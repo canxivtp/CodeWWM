@@ -64,3 +64,5 @@ Automatic redeem-code tool for **Where Winds Meet**. Paste your code list, click
 - This tool automates in-game actions. Use it at your own risk
 
 Support and bug reports: https://discord.gg/4FGsxzx9RH
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/canxi)
